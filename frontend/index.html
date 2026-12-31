@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Waste Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🌿</div>
+    <h1>Food Waste Reduction</h1>
+    <p>Food Expiry Management System</p>
+</header>
+    
+<nav>
+    <a href="#">Home</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#add-food">Add Food</a>
+    <a href="#food-list">Food List</a>
+    <a href="#expiry-alerts">Expiry Alerts</a>
+    <a href="#expired-food">Expired Food</a>
+</nav>
+
+
+    <section class="welcome">
+        <h2>Welcome!</h2>
+        <p>Manage food items and reduce food wastage.</p>
+    </section>
+
+    <section id="food-list">
+        <h2>All Food Items</h2>
+        <ul id="foodItems"></ul>
+    </section>
+
+    <section id="expiry-alerts">
+        <h2>Expiry Alerts</h2>
+        <ul id="expiringItems"></ul>
+    </section>
+
+    <section id="expired-food">
+        <h2>Expired Food Items</h2>
+        <ul id="expiredItems"></ul>
+    </section>
+
+
+    <section id="add-food">
+        <h2>Add Food Item</h2>
+
+        <input type="text" id="foodName"
+        placeholder="Food Name">
+
+        <input type="number" id="quantity"
+        placeholder="Quantity">
+
+        <input type="date" id="expiryDate">
+
+        <button onclick="addFood()">Add Food</button>
+    </section>
+
+    <section id="food-list">
+        <h2>Food Items</h2>
+        <ul id="foodItems"></ul>
+    </section>
+    <script src="./script.js"></script>
+</body>
+</html> 
+<script src="./script.js"></script>  
